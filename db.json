@@ -3527,6 +3527,30 @@
   },
   "logs": [
     {
+      "id": "log-1797137443619-nabu",
+      "timestamp": "2026-12-13T04:50:43.619Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1797137338241-36sp",
+      "timestamp": "2026-12-13T04:48:58.242Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1797137338214-7mrb",
+      "timestamp": "2026-12-13T04:48:58.214Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1797137331259-xaxw",
+      "timestamp": "2026-12-13T04:48:51.259Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1797055377125-iix6",
       "timestamp": "2026-12-12T06:02:57.125Z",
       "level": "INFO",
@@ -10109,34 +10133,8 @@
       "level": "INFO",
       "message": "Successfully generated exports: TXT -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_158_The_Shattered_Crucible.txt, DOCX -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_158_The_Shattered_Crucible.docx",
       "episodeNumber": 158
-    },
-    {
-      "id": "log-1792806802379-ijgu",
-      "timestamp": "2026-10-24T01:53:22.379Z",
-      "level": "INFO",
-      "message": "Saved Episode #158 in archive. Saving output files...",
-      "episodeNumber": 158
-    },
-    {
-      "id": "log-1792806802318-2y2n",
-      "timestamp": "2026-10-24T01:53:22.318Z",
-      "level": "INFO",
-      "message": "Successfully received story: \"The Shattered Crucible\" (~1588 words)."
-    },
-    {
-      "id": "log-1792806755365-9cj1",
-      "timestamp": "2026-10-24T01:52:35.365Z",
-      "level": "INFO",
-      "message": "Querying AI Provider to build chapter prose..."
-    },
-    {
-      "id": "log-1792806755346-0yfe",
-      "timestamp": "2026-10-24T01:52:35.346Z",
-      "level": "INFO",
-      "message": "Initiating Story Generation Pipeline."
     }
   ],
   "currentProjectTitle": "Grande Cosmic",
-  "projects": [],
-  "lastSummary": "As the command word unleashes the ancient cosmic core within Silas's eye, the subterranean vault under the Astral Citadel begins to collapse into a boundless starry void. When High Council Judicators descend to forcefully extract Silas's corrupted core to preserve the Citadel's siphon, Silas channels the void's gravity through his broadsword, shattering the vault floor and sending himself and Lyra plunging into the cosmic abyss below."
+  "projects": []
 }
