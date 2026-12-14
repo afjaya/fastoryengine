@@ -3541,6 +3541,30 @@
   },
   "logs": [
     {
+      "id": "log-1797245842133-3if1",
+      "timestamp": "2026-12-14T10:57:22.133Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1797245797038-wore",
+      "timestamp": "2026-12-14T10:56:37.038Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1797245797021-3hyr",
+      "timestamp": "2026-12-14T10:56:37.021Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1797245789613-54f1",
+      "timestamp": "2026-12-14T10:56:29.613Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1797192887554-5bcr",
       "timestamp": "2026-12-13T20:14:47.554Z",
       "level": "INFO",
@@ -10119,37 +10143,8 @@
       "level": "INFO",
       "message": "Google Drive Upload failed: Service Accounts do not have storage quota. Leverage shared drives (https://developers.google.com/workspace/drive/api/guides/about-shareddrives), or use OAuth delegation (http://support.google.com/a/answer/7281227) instead.",
       "episodeNumber": 159
-    },
-    {
-      "id": "log-1792835101680-mga4",
-      "timestamp": "2026-10-24T09:45:01.680Z",
-      "level": "INFO",
-      "message": "Initiating Google Drive file backup and upload to folder ID [root]...",
-      "episodeNumber": 159
-    },
-    {
-      "id": "log-1792835101661-vohu",
-      "timestamp": "2026-10-24T09:45:01.661Z",
-      "level": "WARNING",
-      "message": "SMTP Settings are incomplete. Skipping email delivery.",
-      "episodeNumber": 159
-    },
-    {
-      "id": "log-1792835101514-uakr",
-      "timestamp": "2026-10-24T09:45:01.514Z",
-      "level": "INFO",
-      "message": "Initiating SMTP email delivery to BangRijal@gmail.com...",
-      "episodeNumber": 159
-    },
-    {
-      "id": "log-1792835101498-4xw4",
-      "timestamp": "2026-10-24T09:45:01.498Z",
-      "level": "INFO",
-      "message": "Successfully generated exports: TXT -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_159_The_Eye_of_the_Siphon.txt, DOCX -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_159_The_Eye_of_the_Siphon.docx",
-      "episodeNumber": 159
     }
   ],
   "currentProjectTitle": "Grande Cosmic",
-  "projects": [],
-  "lastSummary": "After surviving a perilous plunge into the abyss beneath the Astral Citadel, Silas and Lyra land on a forgotten ancestral arch, where they discover that the Citadel is powered by a chained, dying Star-Sovereign. Before they can plan their next move, an ancient First-Era construct awakens to execute them, just as High Council pursuers descend from the ruins above."
+  "projects": []
 }
