@@ -3709,6 +3709,30 @@
   },
   "logs": [
     {
+      "id": "log-1797859600564-jgqr",
+      "timestamp": "2026-12-21T13:26:40.564Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1797859584687-fkok",
+      "timestamp": "2026-12-21T13:26:24.687Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1797859584667-eyi7",
+      "timestamp": "2026-12-21T13:26:24.667Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1797859577338-9zqq",
+      "timestamp": "2026-12-21T13:26:17.338Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1797732898995-362c",
       "timestamp": "2026-12-20T02:14:58.995Z",
       "level": "INFO",
@@ -10291,34 +10315,8 @@
       "level": "INFO",
       "message": "Successfully generated exports: TXT -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_171_Echoes_of_the_First_Heart.txt, DOCX -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_171_Echoes_of_the_First_Heart.docx",
       "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241786663-lert",
-      "timestamp": "2026-10-29T02:43:06.663Z",
-      "level": "INFO",
-      "message": "Saved Episode #171 in archive. Saving output files...",
-      "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241786597-aaw8",
-      "timestamp": "2026-10-29T02:43:06.597Z",
-      "level": "INFO",
-      "message": "Successfully received story: \"Echoes of the First Heart\" (~1738 words)."
-    },
-    {
-      "id": "log-1793241755145-i5oh",
-      "timestamp": "2026-10-29T02:42:35.145Z",
-      "level": "INFO",
-      "message": "Querying AI Provider to build chapter prose..."
-    },
-    {
-      "id": "log-1793241755124-xp06",
-      "timestamp": "2026-10-29T02:42:35.124Z",
-      "level": "INFO",
-      "message": "Initiating Story Generation Pipeline."
     }
   ],
   "currentProjectTitle": "Grande Cosmic",
-  "projects": [],
-  "lastSummary": "Sir Silas Vance uncovers his corrupted astral eye to battle a squad of High Council Null-Inquisitors on a failing maintenance gantry. During the violent clash, Lyra identifies a volatile mana conduit beneath the floor, which Silas ruptures using his corrupted cosmic energy to destroy the inquisitors' null-fields. The resulting explosion shatters the floor and fully exposes the massive parasitic star-god below, which telepathically addresses Silas as a peer just as High Council reinforcements prepare an orbital purge beam above."
+  "projects": []
 }
