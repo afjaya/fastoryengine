@@ -3709,6 +3709,30 @@
   },
   "logs": [
     {
+      "id": "log-1797944120648-nxby",
+      "timestamp": "2026-12-22T12:55:20.648Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1797944103021-qkms",
+      "timestamp": "2026-12-22T12:55:03.021Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1797944102987-8l8h",
+      "timestamp": "2026-12-22T12:55:02.987Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1797944095626-lzqa",
+      "timestamp": "2026-12-22T12:54:55.626Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1797912303429-rf68",
       "timestamp": "2026-12-22T04:05:03.429Z",
       "level": "ERROR",
@@ -10285,32 +10309,6 @@
       "timestamp": "2026-10-29T11:41:17.078Z",
       "level": "INFO",
       "message": "Querying AI Provider to build chapter prose..."
-    },
-    {
-      "id": "log-1793274077058-nctv",
-      "timestamp": "2026-10-29T11:41:17.058Z",
-      "level": "INFO",
-      "message": "Initiating Story Generation Pipeline."
-    },
-    {
-      "id": "log-1793274069958-0un6",
-      "timestamp": "2026-10-29T11:41:09.958Z",
-      "level": "INFO",
-      "message": "Background scheduler daemon started."
-    },
-    {
-      "id": "log-1793241787990-n0z6",
-      "timestamp": "2026-10-29T02:43:07.990Z",
-      "level": "INFO",
-      "message": "Story Generation Pipeline Completed Successfully!",
-      "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241787967-i034",
-      "timestamp": "2026-10-29T02:43:07.967Z",
-      "level": "INFO",
-      "message": "Google Drive Upload failed: Service Accounts do not have storage quota. Leverage shared drives (https://developers.google.com/workspace/drive/api/guides/about-shareddrives), or use OAuth delegation (http://support.google.com/a/answer/7281227) instead.",
-      "episodeNumber": 171
     }
   ],
   "currentProjectTitle": "Grande Cosmic",
