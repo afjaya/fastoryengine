@@ -3709,6 +3709,30 @@
   },
   "logs": [
     {
+      "id": "log-1797912303429-rf68",
+      "timestamp": "2026-12-22T04:05:03.429Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1797912283300-ynbv",
+      "timestamp": "2026-12-22T04:04:43.300Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1797912283270-vhl6",
+      "timestamp": "2026-12-22T04:04:43.270Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1797912276292-1h8g",
+      "timestamp": "2026-12-22T04:04:36.292Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1797859600564-jgqr",
       "timestamp": "2026-12-21T13:26:40.564Z",
       "level": "ERROR",
@@ -10286,34 +10310,6 @@
       "timestamp": "2026-10-29T02:43:07.967Z",
       "level": "INFO",
       "message": "Google Drive Upload failed: Service Accounts do not have storage quota. Leverage shared drives (https://developers.google.com/workspace/drive/api/guides/about-shareddrives), or use OAuth delegation (http://support.google.com/a/answer/7281227) instead.",
-      "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241786851-4uoe",
-      "timestamp": "2026-10-29T02:43:06.851Z",
-      "level": "INFO",
-      "message": "Initiating Google Drive file backup and upload to folder ID [root]...",
-      "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241786834-i3q8",
-      "timestamp": "2026-10-29T02:43:06.834Z",
-      "level": "WARNING",
-      "message": "SMTP Settings are incomplete. Skipping email delivery.",
-      "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241786817-20gz",
-      "timestamp": "2026-10-29T02:43:06.817Z",
-      "level": "INFO",
-      "message": "Initiating SMTP email delivery to BangRijal@gmail.com...",
-      "episodeNumber": 171
-    },
-    {
-      "id": "log-1793241786798-flzf",
-      "timestamp": "2026-10-29T02:43:06.798Z",
-      "level": "INFO",
-      "message": "Successfully generated exports: TXT -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_171_Echoes_of_the_First_Heart.txt, DOCX -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_171_Echoes_of_the_First_Heart.docx",
       "episodeNumber": 171
     }
   ],
