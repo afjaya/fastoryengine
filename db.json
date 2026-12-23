@@ -3723,6 +3723,30 @@
   },
   "logs": [
     {
+      "id": "log-1798029386512-emz2",
+      "timestamp": "2026-12-23T12:36:26.512Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1798029370521-xgz5",
+      "timestamp": "2026-12-23T12:36:10.521Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1798029370485-qbtr",
+      "timestamp": "2026-12-23T12:36:10.485Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1798029363292-51pp",
+      "timestamp": "2026-12-23T12:36:03.292Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1797996771195-d4kc",
       "timestamp": "2026-12-23T03:32:51.195Z",
       "level": "INFO",
@@ -10297,35 +10321,8 @@
       "level": "INFO",
       "message": "Initiating SMTP email delivery to BangRijal@gmail.com...",
       "episodeNumber": 173
-    },
-    {
-      "id": "log-1793299042112-xi07",
-      "timestamp": "2026-10-29T18:37:22.112Z",
-      "level": "INFO",
-      "message": "Successfully generated exports: TXT -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_173_The_Crucible_of_Glass_and_Void.txt, DOCX -> /home/runner/work/fastoryengine/fastoryengine/stories/Episode_173_The_Crucible_of_Glass_and_Void.docx",
-      "episodeNumber": 173
-    },
-    {
-      "id": "log-1793299042007-g5oh",
-      "timestamp": "2026-10-29T18:37:22.007Z",
-      "level": "INFO",
-      "message": "Saved Episode #173 in archive. Saving output files...",
-      "episodeNumber": 173
-    },
-    {
-      "id": "log-1793299041947-9mck",
-      "timestamp": "2026-10-29T18:37:21.947Z",
-      "level": "INFO",
-      "message": "Successfully received story: \"The Crucible of Glass and Void\" (~1555 words)."
-    },
-    {
-      "id": "log-1793299011933-xyi2",
-      "timestamp": "2026-10-29T18:36:51.933Z",
-      "level": "INFO",
-      "message": "Querying AI Provider to build chapter prose..."
     }
   ],
   "currentProjectTitle": "Grande Cosmic",
-  "projects": [],
-  "lastSummary": "Sir Silas Vance channels his unstable, corrupted astral eye to create a hard-light bridge, allowing Lyra Thorne to reach a structural siphon and redirect an incoming High Council purge beam. The beam's immense energy overwhelms the parasitic star-god below, but the resulting gravitational shear collapses the siphon column. The episode ends with the multi-ton structure—and Lyra—falling into the leviathan's burning maw."
+  "projects": []
 }
