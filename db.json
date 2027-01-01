@@ -3961,6 +3961,30 @@
   },
   "logs": [
     {
+      "id": "log-1798775847991-q32y",
+      "timestamp": "2027-01-01T03:57:27.991Z",
+      "level": "ERROR",
+      "message": "Pipeline aborted due to error: Gemini Generation failed: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "id": "log-1798775798673-88tl",
+      "timestamp": "2027-01-01T03:56:38.673Z",
+      "level": "INFO",
+      "message": "Querying AI Provider to build chapter prose..."
+    },
+    {
+      "id": "log-1798775798655-in2w",
+      "timestamp": "2027-01-01T03:56:38.655Z",
+      "level": "INFO",
+      "message": "Initiating Story Generation Pipeline."
+    },
+    {
+      "id": "log-1798775791274-t4dz",
+      "timestamp": "2027-01-01T03:56:31.274Z",
+      "level": "INFO",
+      "message": "Background scheduler daemon started."
+    },
+    {
       "id": "log-1798723488764-mkrh",
       "timestamp": "2026-12-31T13:24:48.764Z",
       "level": "INFO",
@@ -10531,37 +10555,8 @@
       "level": "INFO",
       "message": "Story Generation Pipeline Completed Successfully!",
       "episodeNumber": 190
-    },
-    {
-      "id": "log-1793885336761-fw5k",
-      "timestamp": "2026-11-05T13:28:56.761Z",
-      "level": "INFO",
-      "message": "Google Drive Upload failed: Service Accounts do not have storage quota. Leverage shared drives (https://developers.google.com/workspace/drive/api/guides/about-shareddrives), or use OAuth delegation (http://support.google.com/a/answer/7281227) instead.",
-      "episodeNumber": 190
-    },
-    {
-      "id": "log-1793885335113-f64e",
-      "timestamp": "2026-11-05T13:28:55.113Z",
-      "level": "INFO",
-      "message": "Initiating Google Drive file backup and upload to folder ID [root]...",
-      "episodeNumber": 190
-    },
-    {
-      "id": "log-1793885335097-dly2",
-      "timestamp": "2026-11-05T13:28:55.097Z",
-      "level": "WARNING",
-      "message": "SMTP Settings are incomplete. Skipping email delivery.",
-      "episodeNumber": 190
-    },
-    {
-      "id": "log-1793885335080-843g",
-      "timestamp": "2026-11-05T13:28:55.080Z",
-      "level": "INFO",
-      "message": "Initiating SMTP email delivery to BangRijal@gmail.com...",
-      "episodeNumber": 190
     }
   ],
   "currentProjectTitle": "Grande Cosmic",
-  "projects": [],
-  "lastSummary": "Silas, Lyra, and Kaelen face High Inquisitor Vane over the expanding void-bleed singularity. Silas manages to throw the malnourished Kaelen up to Lyra's precarious safety before engaging Vane in a brutal melee. Pushed to his absolute physical limit, Silas removes his eye-patch to unleash the forbidden, unstable cosmic essence in his left eye, shattering the structural keystone beneath them and dragging Vane down into the uncharted abyss of the Citadel's deepest vaults."
+  "projects": []
 }
